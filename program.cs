@@ -4,6 +4,6 @@ public class Program
 {
     static void Main(string[] args)
     { 
-        Console.WriteLine("Bonjour tout le monde");
+        Console.WriteLine("Bonjour a tous!");
     }
 }
